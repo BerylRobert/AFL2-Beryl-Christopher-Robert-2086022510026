@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symptom Checker - Cat Care</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-light bg-white shadow-sm sticky-top">
+    <div class="container flex-wrap gap-2">
+
+        <a class="navbar-brand d-flex align-items-center" href="Dashboard.html">
+            <img src="assets/img/logo.png" alt="Logo" width="30" height="30" class="me-2">
+            <span class="fw-bold" style="color: #FF9F1A;">Symptom Checker</span>
+        </a>
+
+        <ul class="navbar-nav flex-row gap-3 align-items-center flex-wrap">
+            <li class="nav-item"><a class="nav-link small" href="Dashboard.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link small" href="FoodBarter.html">Food Barter</a></li>
+            <li class="nav-item"><a class="nav-link small" href="#">Cat Sitter</a></li>
+            <li class="nav-item"><a class="nav-link small" href="#">SOS Alerts</a></li>
+            <li class="nav-item">
+                <div class="input-group input-group-sm">
+                    <input type="text" class="form-control bg-light border-0" placeholder="Search in site">
+                    <span class="input-group-text bg-light border-0 text-muted">
+                        <img src="assets/img/icon-search.svg" alt="Search" width="16">
+                    </span>
+                </div>
+            </li>
+        </ul>
+
+    </div>
+</nav>
+
+    <section class="py-5 text-center bg-white">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="fw-bold mb-2" style="color: #374151;">What is your cat experiencing?</h2>
+            <p class="text-muted small mb-4">(e.g., yellow vomit, lethargic, loss of appetite)</p>
+            
+            <div class="mx-auto mb-4" style="max-width: 500px;">
+                <div class="input-group mb-4 shadow-sm rounded-pill overflow-hidden border">
+                    <input type="text" class="form-control border-0 px-4" placeholder="What is your cat experiencing?">
+                    <button class="btn border-0 px-3 bg-white text-warning">✏️</button>
+                </div>
+                <button class="btn btn-lg px-5 fw-bold text-white shadow" style="background-color: #FF9F1A; border-radius: 12px; font-size: 1rem;">
+                    Check Symptoms →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container" style="max-width: 1000px;">
+            <h3 class="text-center fw-bold mb-5" style="color: #374151;">Common Symptoms</h3>
+            <div class="row g-4">
+                
+                <div class="col-md-4">
+                    <div class="card h-100 symptom-card p-4 border-0 shadow-sm text-center">
+                        <div class="mb-3 d-flex align-items-center justify-content-center">
+                            <img src="assets/img/icon-lethargic.png" alt="Lethargic"> </div>
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <h6 class="fw-bold text-dark mb-0">Lethargic</h6>
+                        </div>
+                        <p class="text-muted small mb-0">A sign your cat might be sick or experiencing serious dehydration.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 symptom-card p-4 border-0 shadow-sm text-center">
+                        <div class="mb-3 d-flex align-items-center justify-content-center">
+                            <img src="assets/img/icon-vomiting.png" alt="Vomiting"> </div>
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <h6 class="fw-bold text-dark mb-0">Vomiting</h6>
+                        </div>
+                        <p class="text-muted small mb-0">Needs attention if vomiting frequently or accompanied by blood.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 symptom-card p-4 border-0 shadow-sm text-center">
+                        <div class="mb-3 d-flex align-items-center justify-content-center">
+                            <img src="assets/img/icon-LOA.png" alt="Loss of Appetite"> </div>
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <h6 class="fw-bold text-dark mb-0">Loss Of Appetite</h6>
+                        </div>
+                        <p class="text-muted small mb-0">Cat not eating can be a sign of digestive issues or stress.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container" style="max-width: 1000px;">
+            <h3 class="text-center fw-bold mb-5" style="color: #374151;">Emergency First Aid Steps</h3>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 border-0 rounded-4 h-100 shadow-sm bg-white text-start">
+                        <h1 class="display-4 fw-bold opacity-25" style="color: #FF9F1A;">1</h1>
+                        <h6 class="fw-bold" style="color: #FF9F1A;">Stay Calm & Observe</h6>
+                        <p class="text-muted small">Take a deep breath. Carefully notice breathing patterns and unusual behaviors without panicking.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border-0 rounded-4 h-100 shadow-sm bg-white text-start">
+                        <h1 class="display-4 fw-bold opacity-25" style="color: #FF9F1A;">2</h1>
+                        <h6 class="fw-bold" style="color: #FF9F1A;">Isolate & Comfort</h6>
+                        <p class="text-muted small">Gently move your cat to a quiet, safe, and confined space away from other pets or noise.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border-0 rounded-4 h-100 shadow-sm bg-white text-start">
+                        <h1 class="display-4 fw-bold opacity-25" style="color: #FF9F1A;">3</h1>
+                        <h6 class="fw-bold" style="color: #FF9F1A;">Prepare for Vet Transport</h6>
+                        <p class="text-muted small">Get the carrier ready immediately and write down all observed symptoms to show the vet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 mt-5 border-top">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center" style="max-width: 850px;">
+            <p class="mb-0 text-muted small">© 2026 Cat Care</p>
+            <div class="d-flex gap-4 mt-3 mt-md-0">
+                <a href="#" class="text-decoration-none text-muted small">Privacy Policy</a>
+                <a href="#" class="text-decoration-none text-muted small">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

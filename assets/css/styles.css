@@ -1,0 +1,99 @@
+.action-card {
+    border: 1px solid #F3F4F6 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+    transition: transform 0.2s ease;
+    background-color: #ffffff;
+}
+
+.action-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.icon-box {
+    background-color: #FFF7ED !important;
+    min-width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-card p.fw-bold {
+    font-size: 0.95rem;
+    color: #374151 !important;
+}
+
+.action-card p.text-muted {
+    font-size: 0.75rem;
+}
+
+.social-scroll {
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
+}
+
+.social-scroll::-webkit-scrollbar {
+    display: none; 
+}
+
+/* --- SYMPTOM PAGE STYLES --- */
+.symptom-card {
+    border-radius: 16px !important;
+    background-color: #ffffff;
+    transition: transform 0.2s ease;
+    border: 1px solid #f8f9fa !important;
+}
+
+.symptom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.icon-box-small {
+    background-color: #FFF7ED !important;
+    min-width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- FOOD BARTER STYLES --- */
+.product-card {
+    border-radius: 12px !important;
+    transition: transform 0.2s ease;
+    background-color: #F8F9FA;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-img-box {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img-box img {
+    max-height: 200px;
+    width: auto;
+    object-fit: contain;
+}
+
+.card-body {
+    background-color: #ffffff;
+    border-radius: 0 0 12px 12px;
+}
+
+.badge {
+    font-size: 0.7rem;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: 500;
+}
